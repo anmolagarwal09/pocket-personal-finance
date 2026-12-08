@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.secrets/
+.wrangler/
+node_modules/
+*.log
+*.db
+*.sqlite*
+wallet-backup*
